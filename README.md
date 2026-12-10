@@ -70,6 +70,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
   Open-source multi-tenant logistics operating system for shipment processing, service centers, fleet operations, manifests, customer tracking, and delivery workflows.
 - **[KubeRiva](https://www.kuberiva.com/)** [![GitHub stars](https://img.shields.io/github/stars/kuberiva/kuberiva?style=social&color=white)](https://github.com/kuberiva/kuberiva/stargazers)  
   Open-source AI-native Order Management System with multi-channel ingestion, AI-powered sourcing/fulfillment, real-time inventory, and natural language assistant. Apache 2.0, Docker-ready.
+- **[parcel-landed-cost](https://github.com/maisonlooks/parcel-landed-cost)** [![GitHub stars](https://img.shields.io/github/stars/maisonlooks/parcel-landed-cost?style=social&color=white)](https://github.com/maisonlooks/parcel-landed-cost/stargazers)
+  Open-source zero-dependency Node.js library and CLI for international parcel volumetric weight (5000/6000/8000 divisors), FX markup landed-cost math, and marketplace URL normalization. MIT license.
 
 ### Additional Strong Open-Source Options 🌟
 - **Odoo Community Edition** — Full open-source ERP with inventory, shipping, procurement, and warehouse modules.
