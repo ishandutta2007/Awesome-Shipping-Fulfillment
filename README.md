@@ -44,6 +44,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Easyship](https://www.easyship.com/)** | Global multi-carrier shipping platform strong on cross-border, duties/taxes (DDP/DDU) at checkout, and 550+ couriers. | Starts at $29/mo | 50 shipments/mo | $50M+ |
 | **[ShipHero](https://shiphero.com/)** | High-volume warehouse management system (WMS) for 3PLs and brands with picking, packing, inventory, and shipping automation. | WMS starts at $1,995/mo | None | $50M+ |
 | **[Ordoro](https://www.ordoro.com/)** | Inventory, order, and shipping management platform especially strong for dropshipping and multi-channel sellers. | Pro starts at $59/mo | 1,000 orders/mo | $10M |
+| **[ParcelClarity](https://www.parcelclarity.app/)** | 3PL rate card, quoting and billing software that adds residential, delivery-area and fuel charges to quotes, sends weekly client invoices and audits UPS, FedEx and USPS bills. Free [DIM weight calculator](https://www.parcelclarity.app/dim-weight-calculator). | Starts at $299/mo | Free DIM weight calculator | Early stage |
 
 
 ## Open-Source GitHub Projects 💻
